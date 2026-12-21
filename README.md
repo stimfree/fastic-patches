@@ -17,7 +17,7 @@ Click the button below, or manually add this repo URL to Morphe Manager: https:/
 | **Spoof signing certificate** | Reports the original signing certificate to Firebase so the app works after being re-signed. |
 | **Unlock Fastic Plus** | Reports an active `fastic_plus` entitlement to the Flutter layer. |
 
-**Supported app versions:** Fastic `1.276.0` (Android 12+, min SDK 32), plus experimental support for other versions.
+**Supported app versions:** Fastic `1.277.0` (Android 12+, min SDK 32), plus experimental support for other versions.
 
 ## 🛠️ Building locally
 
