@@ -1,0 +1,5 @@
+## [1.0.1-dev.1](https://github.com/stimfree/fastic-patches/compare/v1.0.0...v1.0.1-dev.1) (2026-12-21)
+
+### 🚀 Updated App Support
+
+* Update max supported Fastic version to 1.277.0 ([f363fd7](https://github.com/stimfree/fastic-patches/commit/f363fd71d5b3699abc59cea4a544dced4827d5d4))
